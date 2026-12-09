@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+kubernetes
+psycopg2-binary
+sqlalchemy
+pydantic
+python-dotenv
+prometheus-api-client
